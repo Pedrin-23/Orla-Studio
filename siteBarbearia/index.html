@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Barbearia Corte &amp; Estilo | Cabo Frio</title>
+  <meta name="description" content="Barbearia Corte & Estilo em Cabo Frio. Corte preciso, barba na toalha quente e acabamento na navalha com agendamento direto pelo WhatsApp.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="#inicio" class="brand-wordmark">Corte &amp; Estilo</a>
+      <nav class="main-nav" aria-label="Menu principal">
+        <a href="#servicos">Serviços</a>
+        <a href="#oficio" class="nav-secondary">Ofício</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <picture class="hero-media">
+        <img
+          src="assets/images/hero-barbearia.jpg"
+          alt="Interior da Barbearia Corte & Estilo em Cabo Frio com cadeira de couro escuro, espelhos amplos e iluminação natural"
+          width="1600"
+          height="900"
+          fetchpriority="high"
+        >
+      </picture>
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="hero-content">
+        <h1 class="hero-title" id="hero-title">Barbearia Corte &amp; Estilo</h1>
+        <div class="hero-bar">
+          <p class="hero-subtitle">Corte preciso, barba na toalha quente e acabamento na navalha no Centro de Cabo Frio.</p>
+          <a
+            class="btn-primary"
+            href="https://wa.me/5522999999999?text=Ol%C3%A1%2C%20quero%20agendar%20um%20hor%C3%A1rio%20na%20Barbearia%20Corte%20%26%20Estilo."
+            target="_blank"
+            rel="noopener noreferrer"
+          >Agendar pelo WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services-section" id="servicos" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-intro">
+          <h2 id="services-title">Serviços e agendamento</h2>
+          <p class="section-desc">Escolha o atendimento abaixo e monte sua mensagem pronta para reservar horário pelo WhatsApp.</p>
+        </div>
+
+        <div class="services-layout">
+          <fieldset class="service-ledger">
+            <legend class="sr-only">Selecione um serviço</legend>
+
+            <label class="service-row">
+              <input type="radio" name="service" value="Corte" data-price="35" checked>
+              <span class="service-radio-indicator" aria-hidden="true"></span>
+              <span class="service-info">
+                <span class="service-name">Corte</span>
+                <span class="service-copy">Corte masculino com acabamento na navalha e finalização.</span>
+              </span>
+              <span class="service-price">R$ 35</span>
+            </label>
+
+            <label class="service-row">
+              <input type="radio" name="service" value="Barba" data-price="25">
+              <span class="service-radio-indicator" aria-hidden="true"></span>
+              <span class="service-info">
+                <span class="service-name">Barba</span>
+                <span class="service-copy">Modelagem da barba, toalha quente e acabamento alinhado.</span>
+              </span>
+              <span class="service-price">R$ 25</span>
+            </label>
+
+            <label class="service-row">
+              <input type="radio" name="service" value="Combo Corte e Barba" data-price="55">
+              <span class="service-radio-indicator" aria-hidden="true"></span>
+              <span class="service-info">
+                <span class="service-name">Combo Corte e Barba</span>
+                <span class="service-copy">Corte completo com barba para sair pronto no mesmo atendimento.</span>
+              </span>
+              <span class="service-price">R$ 55</span>
+            </label>
+          </fieldset>
+
+          <aside class="booking-panel" aria-label="Resumo do agendamento">
+            <div class="booking-field">
+              <span class="field-label" id="period-label">Período preferido</span>
+              <div class="segmented-control" role="radiogroup" aria-labelledby="period-label">
+                <label class="segment">
+                  <input type="radio" name="period" value="manhã (9h às 12h)" checked>
+                  <span>Manhã</span>
+                </label>
+                <label class="segment">
+                  <input type="radio" name="period" value="tarde (12h às 16h)">
+                  <span>Tarde</span>
+                </label>
+                <label class="segment">
+                  <input type="radio" name="period" value="fim de tarde (16h às 19h)">
+                  <span>Fim de tarde</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="booking-field">
+              <label class="field-label" for="booking-day">Dia desejado</label>
+              <select class="booking-select" id="booking-day" name="day">
+                <option value="hoje">Hoje</option>
+                <option value="amanhã">Amanhã</option>
+                <option value="nesta semana">Nesta semana</option>
+                <option value="no sábado">No sábado</option>
+              </select>
+            </div>
+
+            <div class="booking-summary">
+              <div class="summary-line">
+                <span class="summary-label">Atendimento selecionado</span>
+                <strong class="summary-value" id="summary-service">Corte</strong>
+              </div>
+              <div class="summary-line">
+                <span class="summary-label">Valor</span>
+                <strong class="summary-price" id="summary-price">R$ 35</strong>
+              </div>
+              <p class="summary-preview" id="summary-preview">Horário para hoje, período da manhã (9h às 12h).</p>
+            </div>
+
+            <a
+              class="btn-primary btn-full"
+              id="booking-cta"
+              href="https://wa.me/5522999999999?text=Ol%C3%A1%2C%20quero%20agendar%20Corte%20(R%24%2035)%20para%20hoje%2C%20no%20per%C3%ADodo%20da%20manh%C3%A3%20(9h%20%C3%A0s%2012h)%2C%20na%20Barbearia%20Corte%20%26%20Estilo."
+              target="_blank"
+              rel="noopener noreferrer"
+            >Confirmar horário no WhatsApp</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section craft-section" id="oficio" aria-labelledby="craft-title">
+      <div class="container craft-grid">
+        <div class="craft-copy" data-reveal>
+          <h2 id="craft-title">Acabamento na navalha e atenção em cada detalhe</h2>
+          <p>Cada atendimento segue o ritmo necessário para acertar o degradê, alinhar o desenho da barba e finalizar sem pressa.</p>
+          <ul class="craft-list">
+            <li>Toalha quente para preparar a pele antes da navalha.</li>
+            <li>Corte adaptado ao formato do rosto e ao caimento natural do cabelo.</li>
+            <li>Atendimento com hora marcada no Centro de Cabo Frio para evitar espera.</li>
+          </ul>
+        </div>
+        <figure class="craft-media" data-reveal>
+          <img
+            src="assets/images/craft-corte.jpg"
+            alt="Barbeiro finalizando corte masculino degradê com máquina e pente"
+            width="900"
+            height="1200"
+            loading="lazy"
+          >
+        </figure>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="galeria" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="section-intro">
+          <h2 id="gallery-title">O espaço e o trabalho</h2>
+          <p class="section-desc">Um ambiente organizado, silencioso e preparado para cuidar do corte e da barba com conforto.</p>
+        </div>
+
+        <div class="gallery-mosaic">
+          <button
+            type="button"
+            class="gallery-item gallery-full"
+            data-lightbox-index="0"
+            aria-label="Ampliar foto do ambiente interno da barbearia"
+          >
+            <img
+              src="assets/images/galeria-ambiente.jpg"
+              alt="Ambiente interno da barbearia com duas cadeiras de couro preto e espelhos amplos"
+              width="1600"
+              height="900"
+              loading="lazy"
+            >
+            <span class="gallery-caption">Salão principal no Centro de Cabo Frio</span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-item gallery-standard"
+            data-lightbox-index="1"
+            aria-label="Ampliar foto da bancada com ferramentas de barbearia"
+          >
+            <img
+              src="assets/images/galeria-bancada.jpg"
+              alt="Máquinas, tesouras de aço, navalha e pincel organizados sobre bancada de pedra"
+              width="1500"
+              height="1000"
+              loading="lazy"
+            >
+            <span class="gallery-caption">Ferramentas higienizadas e prontas na bancada</span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-item gallery-tall"
+            data-lightbox-index="2"
+            aria-label="Ampliar foto de modelagem de barba na navalha"
+          >
+            <img
+              src="assets/images/galeria-barba.jpg"
+              alt="Barbeiro modelando a barba com navalha e toalha quente"
+              width="900"
+              height="1200"
+              loading="lazy"
+            >
+            <span class="gallery-caption">Barba com toalha quente e navalha</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contato" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-lead">
+          <h2 id="contact-title">Visite a barbearia</h2>
+          <p class="section-desc">Atendimento no Centro de Cabo Frio com reserva direta pelo WhatsApp.</p>
+          <a
+            class="btn-primary"
+            href="https://wa.me/5522999999999?text=Ol%C3%A1%2C%20quero%20agendar%20um%20hor%C3%A1rio%20na%20Barbearia%20Corte%20%26%20Estilo."
+            target="_blank"
+            rel="noopener noreferrer"
+          >Falar no WhatsApp</a>
+        </div>
+
+        <dl class="contact-details">
+          <div class="contact-row">
+            <dt>Endereço</dt>
+            <dd>
+              Rua das Palmeiras, 120, Centro, Cabo Frio, RJ
+              <a
+                class="inline-link"
+                href="https://www.google.com/maps/search/?api=1&query=Rua+das+Palmeiras+120+Centro+Cabo+Frio+RJ"
+                target="_blank"
+                rel="noopener noreferrer"
+              >Abrir no mapa</a>
+            </dd>
+          </div>
+          <div class="contact-row">
+            <dt>Horário de funcionamento</dt>
+            <dd class="tabular">Segunda a sábado, das 9h às 19h</dd>
+          </div>
+          <div class="contact-row">
+            <dt>WhatsApp</dt>
+            <dd class="tabular">
+              <a
+                class="inline-link"
+                href="https://wa.me/5522999999999?text=Ol%C3%A1%2C%20quero%20agendar%20um%20hor%C3%A1rio%20na%20Barbearia%20Corte%20%26%20Estilo."
+                target="_blank"
+                rel="noopener noreferrer"
+              >(22) 99999-9999</a>
+            </dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Barbearia Corte &amp; Estilo. Todos os direitos reservados.</p>
+      <p>Cabo Frio, RJ</p>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Visualização da foto">
+    <div class="lightbox-shell">
+      <div class="lightbox-top">
+        <p class="lightbox-caption" id="lightbox-caption"></p>
+        <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Fechar foto">Fechar</button>
+      </div>
+      <div class="lightbox-stage">
+        <button type="button" class="lightbox-nav" id="lightbox-prev" aria-label="Foto anterior">Anterior</button>
+        <img id="lightbox-img" src="" alt="">
+        <button type="button" class="lightbox-nav" id="lightbox-next" aria-label="Próxima foto">Próxima</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
